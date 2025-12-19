@@ -1,0 +1,4 @@
+name: filedeleter
+version: '1.0'
+main: org.filedeleter.Filedeleter
+api-version: '1.21'
